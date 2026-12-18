@@ -17,17 +17,6 @@ Aplicación web progresiva para registrar gastos, ingresos y metas de ahorro de 
 - Usar la aplicación sin conexión después de instalarla.
 
 ## 🧭 Cómo funciona
-
-```mermaid
-flowchart LR
-    A[📱 Abrir Mi Billetera] --> B{Registrar movimiento}
-    B --> C[✍️ Manual]
-    B --> D[📷 Foto de boleta]
-    C --> E[💾 Guardado local]
-    D --> E
-    E --> F[📊 Reportes]
-    E --> G[💰 Saldo disponible]
-    E --> H[🎯 Meta de ahorro]
     📈 Módulos principales
 Módulo	Función
 🏠 Inicio	Consulta rápida del saldo
