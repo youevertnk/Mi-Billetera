@@ -1,0 +1,1 @@
+{"name":"Mi Billetera","short_name":"Mi Billetera","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f7f7f1","theme_color":"#17332b","description":"Registro personal de ingresos, gastos y boletas.","icons":[{"src":"icon.svg","sizes":"192x192","type":"image/svg+xml"}]}
