@@ -59,5 +59,6 @@ El código es público, pero los datos personales de cada usuario permanecen en 
 ✅ Funcionamiento offline  
 📄 Licencia
 Proyecto personal de aprendizaje y control financiero.
+
 👨‍💻 Autor:
 Desarrollado por Eber Cristobal Mena
