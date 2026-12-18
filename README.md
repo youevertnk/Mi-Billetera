@@ -1,8 +1,11 @@
-💸 Mi Billetera
+# 💸 Mi Billetera
+
 Aplicación web progresiva para registrar gastos, ingresos y metas de ahorro de forma simple, visual y privada.
 
-🔗 Aplicación: https://youevertnk.github.io/Mi-Billetera/
-📊 Funcionalidades
+🔗 **Aplicación:** [Abrir Mi Billetera](https://youevertnk.github.io/Mi-Billetera/)
+
+## 📊 Funcionalidades
+
 - Registrar gastos manualmente.
 - Usar atajos rápidos: taxi, cine, restaurante, supermercado, micro y más.
 - Subir fotos de boletas.
@@ -13,39 +16,52 @@ Aplicación web progresiva para registrar gastos, ingresos y metas de ahorro de 
 - Consultar el dinero disponible.
 - Eliminar movimientos.
 - Usar la aplicación sin conexión después de instalarla.
-🧭 Cómo funciona
-📱 Abres Mi Billetera
-↓
-✍️ Registras un movimiento manualmente o subes una boleta
-↓
-💾 La información se guarda en tu dispositivo
-↓
-📊 Consultas tus reportes
-↓
-💰 Revisas tu saldo disponible y meta de ahorro
-📈 Módulos principales
-Módulo	Función
-🏠 Inicio	Consulta rápida del saldo y resumen mensual
-➕ Movimiento	Registra gastos, ingresos y retiros
-📷 Boleta	Analiza una foto localmente
-📊 Reportes	Muestra hábitos y categorías de gasto
-👤 Perfil	Configura saldo inicial y meta de ahorro
-🔐 Privacidad
+
+## 🧭 Cómo funciona
+
+📱 Abres Mi Billetera  
+↓  
+✍️ Registras un movimiento o subes una boleta  
+↓  
+💾 La información se guarda en tu dispositivo  
+↓  
+📊 Consultas tus reportes  
+↓  
+💰 Revisas tu saldo y meta de ahorro
+
+## 📈 Módulos principales
+
+| Módulo | Función |
+|---|---|
+| 🏠 Inicio | Consulta rápida del saldo y resumen mensual |
+| ➕ Movimiento | Registra gastos, ingresos y retiros |
+| 📷 Boleta | Analiza una foto localmente |
+| 📊 Reportes | Muestra hábitos y categorías de gasto |
+| 👤 Perfil | Configura saldo inicial y meta de ahorro |
+
+## 🔐 Privacidad
+
 Los movimientos se guardan localmente en el dispositivo.
 
 Mi Billetera:
+
 - No crea movimientos ficticios.
 - No envía tus gastos a una base de datos externa.
 - No almacena tus boletas en internet.
 - Mantiene los datos separados en cada dispositivo.
+
 El código es público, pero los datos personales permanecen en el dispositivo de cada usuario.
-📲 Instalación en iPhone
+
+## 📲 Instalación en iPhone
+
 1. Abre la aplicación desde Safari.
-2. Pulsa el botón Compartir.
-3. Selecciona Agregar a pantalla de inicio.
+2. Pulsa el botón **Compartir**.
+3. Selecciona **Agregar a pantalla de inicio**.
 4. Abre Mi Billetera desde el nuevo ícono.
 5. Cárgala una vez con internet para activar el funcionamiento sin conexión.
-🛠️ Tecnologías utilizadas
+
+## 🛠️ Tecnologías utilizadas
+
 - HTML5
 - CSS3
 - JavaScript
@@ -55,7 +71,9 @@ El código es público, pero los datos personales permanecen en el dispositivo d
 - LocalStorage
 - Tesseract.js OCR
 - SVG responsive
-🧪 Estado del proyecto
+
+## 🧪 Estado del proyecto
+
 - ✅ Registro manual de movimientos
 - ✅ Atajos rápidos
 - ✅ Lectura de boletas
@@ -66,7 +84,9 @@ El código es público, pero los datos personales permanecen en el dispositivo d
 - ✅ Diseño responsive
 - ✅ Funcionamiento sin conexión
 - ✅ Instalación en iPhone como PWA
-🚀 Próximas mejoras
+
+## 🚀 Próximas mejoras
+
 - Sincronización opcional entre dispositivos.
 - Exportación de reportes a PDF o Excel.
 - Categorías personalizadas.
@@ -74,7 +94,11 @@ El código es público, pero los datos personales permanecen en el dispositivo d
 - Presupuestos mensuales.
 - Modo oscuro.
 - Aplicación nativa para iOS y Android.
-📄 Licencia
+
+## 📄 Licencia
+
 Proyecto personal de aprendizaje y control financiero.
-👨‍💻 Autor
-Desarrollado por Eber Cristobal Mena.
+
+## 👨‍💻 Autor
+
+Desarrollado por **Eber Cristobal Mena**.
